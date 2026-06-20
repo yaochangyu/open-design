@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "ai-mqm1qvne",
+  "title": "AI 工作流程",
+  "version": "0.1.0",
+  "description": "``` [既有專案] /init → 建立/更新 CLAUDE.md（專案脈絡） │ ▼ 需求釐清（人 ↔ AI Agent 討論） └─► 產生計劃書（含測試計劃草稿） └─► 討論測試計劃（人 ↔ AI Agent）◄──────────────┐ └─► 檢視完整計劃書 ──(不滿意)──► 修改 ────┘ └─► 實作 + 撰寫測試（AI Agent 逐步執行） └─► 執行測試 ──(失敗)──► 修正 ──┐ └─► 人工",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "candidateId": "855a95e9-8345-46ab-adfe-13be1cb322ca",
+  "projectId": "9183476a-a20d-4846-829b-0d5740fa7e60",
+  "runId": "60ded0e8-4c34-4c85-975c-d6f48c5e8805",
+  "conversationId": "c3325741-0583-4bcf-96c8-03010002f828",
+  "provenance": {
+    "summary": "Detected from mqm1prl7-AI-Agent-開發工作流程.md after a successful run.",
+    "detectedAt": 1781941116084
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqm1prl7-AI-Agent-開發工作流程.md",
+      "label": "mqm1prl7-AI-Agent-開發工作流程.md",
+      "size": 8382,
+      "copied": true
+    }
+  ]
+}
